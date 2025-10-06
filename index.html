@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="styl.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">My Restarant</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Services</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Our Foods
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#first-title">Deserts </a></li>
+                            <li><a class="dropdown-item" href="#second-title">appetizers</a></li>
+                            <li><a class="dropdown-item" href="#third-title">drinks</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+                    </li>
+                </ul>
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                    <button class="btn btn-outline-success" type="submit">Search</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+    <h3 id="first-title">Deserts</h3>
+    <div class="menu">
+        <div class="row row-cols-1 row-cols-md-3 g-4">
+            <div class="col">
+                <div class="card h-100">
+                    <img src="https://media.istockphoto.com/id/803095110/fr/vectoriel/pi%C3%A8ce-%C3%A0-main-tir%C3%A9-de-couches-g%C3%A2teau-au-chocolat-avec-gla%C3%A7age-copeaux.jpg?s=612x612&w=0&k=20&c=NXiGmDgt7iSbtq35tgtru_ZDwLf-I4tPpsCNhNxerX0="
+                        class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="Gateaux Au Chocolat">Gateaux Au Chocolat</h5>
+                        <p class="card-text">Notre gâteau au chocolat, la promesse d'un moment de pur bonheur.</p>
+                    </div>
+                    <div class="card-footer">
+                        <small class="text-body-secondary">Last updated 3 mins ago</small>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card h-100">
+                    <img src="https://files.meilleurduchef.com/mdc/photo/recette/pancake/pancake-1200.jpg"
+                        class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="Pain Cake">Pain Cake</h5>
+                        <p class="card-text">Parfait pour le petit-déjeuner, un goûter gourmand ou comme dessert
+                            inoubliable.</p>
+                    </div>
+                    <div class="card-footer">
+                        <small class="text-body-secondary">Last updated 3 mins ago</small>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card h-100">
+                    <img src="https://media.istockphoto.com/id/512732790/fr/photo/cr%C3%AApes-au-chocolat-et-%C3%A0-la-banane.jpg?s=612x612&w=0&k=20&c=tvxGXbMACteFSyVJG__fjTcWS5f8ZmoedWAzTFJmSVY="
+                        class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="Crepe">Crepe</h5>
+                        <p class="card-text">Dégustez nos crêpes fines et légères, préparées avec amour et garnies à
+                            votre convenance. Un pur délice pour tous les gourmands !.</p>
+                        <div class="card-footer">
+                            <small class="text-body-secondary">Last updated 3 mins ago</small>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <h3 id="second-title">Appetizres</h3>
+    <div class="menu">
+        <div class="row row-cols-1 row-cols-md-3 g-4">
+            <div class="col">
+                <div class="card h-100">
+                    <img src="https://rians.com/wp-content/uploads/2024/04/1000038128.jpg"
+                        class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="Salade Césare">Salade césare</h5>
+                        <p class="card-text">Salade César : Laitue, croûtons, parmesan, sauce Caesar, et votre choix de poulet grillé ou crevettes poêlées..</p>
+                    </div>
+                    <div class="card-footer">
+                        <small class="text-body-secondary">Last updated 3 mins ago</small>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card h-100">
+                    <img src="https://www.kilometre-0.fr/wp-content/uploads/2021/01/20210110Cuisine_mar196.jpg"
+                        class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="Crépes salées">Crépes salées</h5>
+                        <p class="card-text">Découvrez nos délicieuses crêpes salées : fines galettes de sarrasin ou de blé, garnies au choix avec jambon, fromage et œuf pour un repas plein de saveurs</p>
+                    </div>
+                    <div class="card-footer">
+                        <small class="text-body-secondary">Last updated 3 mins ago</small>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card h-100">
+                    <img src="https://www.lagrandeepicerie.com/on/demandware.static/-/Sites-lge-master-catalog/default/dw30bd59ee/images/recette/recette-croissant.jpg?im=FitAndFill,width=1500,height=1500"
+                        class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="Croissant salé">Croissant salé</h5>
+                        <p class="card-text">Croissant salé : La viennoiserie qui vous fait craquer de plaisir. Croustillant à l'extérieur, fondant à l'intérieur, avec une garniture savoureuse.</p>
+                        <div class="card-footer">
+                            <small class="text-body-secondary">Last updated 3 mins ago</small>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <h3 id="third-title">Derinks</h3>
+    <div class="menu">
+        <div class="row row-cols-1 row-cols-md-3 g-4">
+            <div class="col">
+                <div class="card h-100">
+                    <img src="https://pamsdailydish.com/wp-content/uploads/2022/03/COFFEE-CHOCOLATE-CHIP-FRAPUCCINO.jpg"
+                        class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="Hot Coffee">Hot Coffee</h5>
+                        <p class="card-text">Le doux réconfort du café chaud, une invitation à la détente et au partage .</p>
+                    </div>
+                    <div class="card-footer">
+                        <small class="text-body-secondary">Last updated 3 mins ago</small>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card h-100">
+                    <img src="https://frostingandfettuccine.com/wp-content/uploads/2022/12/Caramel-Iced-Coffee-6.jpg"
+                        class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="Iced Coffee">Iced Coffee</h5>
+                        <p class="card-text">La boisson parfaite pour une pause estivale : un café glacé onctueux, plein d'énergie et de douceur</p>
+                    </div>
+                    <div class="card-footer">
+                        <small class="text-body-secondary">Last updated 3 mins ago</small>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card h-100">
+                    <img src="https://images.immediate.co.uk/production/volatile/sites/30/2022/06/Tequila-sunrise-fb8b3ab.jpg"
+                        class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="Cocktail">cocktail</h5>
+                        <p class="card-text"> Évoquez l'ambiance que le cocktail apporte (fête, convivialité, relaxation</p>
+                        <div class="card-footer">
+                            <small class="text-body-secondary">Last updated 3 mins ago</small>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+    <div class="card">
+  <div class="card-header">
+    Featured
+  </div>
+  <div class="card-body">
+    <h5 class="card-title">Contact</h5>
+    <p class="card-text">phone:48047066</p>
+    <p>address:Hamma-lif</p>
+  </div>
+</div>
+</body>
+
+</html>
